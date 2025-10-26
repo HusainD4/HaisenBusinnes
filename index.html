@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAISEN - Professional Photography & Digital Marketing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.3.1/swiper-bundle.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+</head>
+<body>
+   <!-- Loader -->
+    <!-- <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">LOADING</div>
+        </div>
+    </div> -->
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-camera"></i> HAISEN
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#team">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="utility-icons">
+                    <div class="search-icon" onclick="toggleSearch()">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="dark-mode-toggle" onclick="toggleDarkMode()">
+                        <i class="fas fa-moon" id="darkModeIcon"></i>
+                    </div>
+                    <div class="cart-icon" onclick="toggleCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <video class="hero-video" autoplay muted loop>
+            <source src="./assets/intro.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="hero-content">
+            <span class="hero-badge" data-aos="fade-up">PROFESSIONAL AGENCY</span>
+            <h1 data-aos="fade-up" data-aos-delay="200">HAISEN<br>BUSINNES</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">Selamat Datang! Terus Berkembang dan Berusaha Menjadi yg Terbaik!</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                <a href="#services" class="btn-hero btn-primary-hero">
+                    <i class="fas fa-rocket"></i> layanan kami
+                </a>
+                <a href="#portfolio" class="btn-hero btn-secondary-hero">
+                    <i class="fas fa-play"></i> Protfolio Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-subtitle">MENGAPA MEMILIH KAMI</div>
+                <h2 class="section-title">Fitur Unggulan</h2>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <div class="feature-icon-bg"></div>
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3 class="feature-title">Foto Kreatif</h3>
+                    <p class="feature-description">Menciptakan Hasil Foto yang Kreatif dan berusaha sesuai dengan keinginan pelanggan</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <div class="feature-icon-bg"></div>
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">Tim Kami</h3>
+                    <p class="feature-description">Fotografer dan pemasar berpengalaman yang berdedikasi untuk kesuksesan Anda</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <div class="feature-icon-bg"></div>
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="feature-title">Pengiriman Cepat</h3>
+                    <p class="feature-description">Pengiriman cepat tanpa mengorbankan kualitas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <!-- <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-subtitle">PEKERJAAN KAMI</div>
+                <h2 class="section-title">Portofolio Unggulan</h2>
+            </div>
+            <div class="portfolio-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" onclick="filterPortfolio('all')">Semua</button>
+                <button class="filter-btn" onclick="filterPortfolio('wedding')">Wedding</button>
+                <button class="filter-btn" onclick="filterPortfolio('corporate')">Corporate</button>
+                <button class="filter-btn" onclick="filterPortfolio('product')">Product</button>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid">
+                <div class="portfolio-item" data-category="wedding" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://picsum.photos/seed/wedding1/400/400" alt="Wedding Photography" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Wedding</span>
+                        <h3 class="portfolio-title">Romantic Wedding</h3>
+                        <p class="portfolio-description">Capturing love stories with artistic vision</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="corporate" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://picsum.photos/seed/corporate1/400/400" alt="Corporate Photography" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Corporate</span>
+                        <h3 class="portfolio-title">Business Excellence</h3>
+                        <p class="portfolio-description">Professional corporate photography</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="product" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://picsum.photos/seed/product1/400/400" alt="Product Photography" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Product</span>
+                        <h3 class="portfolio-title">Product Showcase</h3>
+                        <p class="portfolio-description">Highlighting product features</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="wedding" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://picsum.photos/seed/wedding2/400/400" alt="Wedding Photography" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Wedding</span>
+                        <h3 class="portfolio-title">Elegant Ceremony</h3>
+                        <p class="portfolio-description">Timeless wedding moments</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="corporate" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://picsum.photos/seed/corporate2/400/400" alt="Corporate Photography" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Corporate</span>
+                        <h3 class="portfolio-title">Team Building</h3>
+                        <p class="portfolio-description">Capturing team spirit</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="product" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://picsum.photos/seed/product2/400/400" alt="Product Photography" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Product</span>
+                        <h3 class="portfolio-title">Creative Shots</h3>
+                        <p class="portfolio-description">Innovative product photography</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Services Section -->
+    <!-- <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-subtitle">OUR SERVICES</div>
+                <h2 class="section-title">What We Offer</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3 class="service-title">Photography</h3>
+                    <p class="service-description">Professional photography services for all occasions</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Wedding Photography</li>
+                        <li><i class="fas fa-check"></i> Portrait Sessions</li>
+                        <li><i class="fas fa-check"></i> Event Coverage</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Videography</h3>
+                    <p class="service-description">Cinematic video production services</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Wedding Films</li>
+                        <li><i class="fas fa-check"></i> Corporate Videos</li>
+                        <li><i class="fas fa-check"></i> Event Documentation</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="service-title">Digital Marketing</h3>
+                    <p class="service-description">Comprehensive digital marketing solutions</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Social Media Management</li>
+                        <li><i class="fas fa-check"></i> SEO Optimization</li>
+                        <li><i class="fas fa-check"></i> Content Creation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Products Section -->
+    <!-- <section class="products" id="products">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-subtitle">PACKAGES</div>
+                <h2 class="section-title">Our Products</h2>
+            </div>
+            <div class="products-header" data-aos="fade-up" data-aos-delay="100">
+                <div class="product-filters">
+                    <select class="filter-select" onchange="sortProducts(this.value)">
+                        <option value="default">Sort By</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                    <select class="filter-select" onchange="filterProducts(this.value)">
+                        <option value="all">All Categories</option>
+                        <option value="packages">Packages</option>
+                        <option value="prints">Prints</option>
+                        <option value="courses">Courses</option>
+                    </select>
+                </div>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <div class="product-card" data-category="packages" data-price="7500000" data-aos="fade-up" data-aos-delay="100">
+                    <span class="product-badge">Popular</span>
+                    <div class="product-image">
+                        <img src="https://picsum.photos/seed/package1/400/250" alt="Premium Package">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist" onclick="toggleWishlist(this, 'Premium Package')">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" onclick="quickView('Premium Package', 7500000)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Packages</div>
+                        <h3 class="product-title">Premium Package</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-count">(128)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 7.500.000</span>
+                            <span class="original-price">Rp 9.000.000</span>
+                            <span class="discount">17%</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Premium Package', 7500000)">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="packages" data-price="15000000" data-aos="fade-up" data-aos-delay="200">
+                    <span class="product-badge new">New</span>
+                    <div class="product-image">
+                        <img src="https://picsum.photos/seed/package2/400/250" alt="Ultimate Package">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist" onclick="toggleWishlist(this, 'Ultimate Package')">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" onclick="quickView('Ultimate Package', 15000000)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Packages</div>
+                        <h3 class="product-title">Ultimate Package</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-count">(89)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 15.000.000</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Ultimate Package', 15000000)">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="prints" data-price="150000" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-image">
+                        <img src="https://picsum.photos/seed/prints1/400/250" alt="Photo Prints">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist" onclick="toggleWishlist(this, 'Photo Prints Premium')">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" onclick="quickView('Photo Prints Premium', 150000)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Prints</div>
+                        <h3 class="product-title">Photo Prints Premium</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-count">(56)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 150.000</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Photo Prints Premium', 150000)">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="courses" data-price="2500000" data-aos="fade-up" data-aos-delay="400">
+                    <span class="product-badge">Popular</span>
+                    <div class="product-image">
+                        <img src="https://picsum.photos/seed/course1/400/250" alt="Photography Course">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist" onclick="toggleWishlist(this, 'Photography Masterclass')">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" onclick="quickView('Photography Masterclass', 2500000)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Courses</div>
+                        <h3 class="product-title">Photography Masterclass</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">(234)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 2.500.000</span>
+                            <span class="original-price">Rp 3.500.000</span>
+                            <span class="discount">29%</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Photography Masterclass', 2500000)">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="packages" data-price="8000000" data-aos="fade-up" data-aos-delay="500">
+                    <div class="product-image">
+                        <img src="https://picsum.photos/seed/digital1/400/250" alt="Digital Marketing">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist" onclick="toggleWishlist(this, 'Digital Marketing Pro')">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" onclick="quickView('Digital Marketing Pro', 8000000)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Packages</div>
+                        <h3 class="product-title">Digital Marketing Pro</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-count">(167)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 8.000.000</span>
+                            <span class="original-price">Rp 10.000.000</span>
+                            <span class="discount">20%</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Digital Marketing Pro', 8000000)">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="prints" data-price="1500000" data-aos="fade-up" data-aos-delay="600">
+                    <span class="product-badge sale">Sale</span>
+                    <div class="product-image">
+                        <img src="https://picsum.photos/seed/album1/400/250" alt="Photo Album">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist" onclick="toggleWishlist(this, 'Luxury Photo Album')">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" onclick="quickView('Luxury Photo Album', 1500000)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Prints</div>
+                        <h3 class="product-title">Luxury Photo Album</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-count">(92)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">Rp 1.500.000</span>
+                            <span class="original-price">Rp 2.000.000</span>
+                            <span class="discount">25%</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Luxury Photo Album', 1500000)">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Team Section -->
+    <!-- <section class="team" id="team">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-subtitle">MEET THE TEAM</div>
+                <h2 class="section-title">Our Professionals</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-member" data-aos="fade-up" data-aos-delay="100">
+                    <div class="member-image">
+                        <img src="https://scontent.cdninstagram.com/v/t51.75761-15/479182471_18146561980371039_8495031032337914353_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ig_cache_key=MzU2ODcwNTg1OTYyNDc2MjQ4OQ%3D%3D.3-ccb1-7&ccb=1-7&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjEwODB4MTM1MC5zZHIuQzMifQ%3D%3D&_nc_ohc=up-vACcdwL8Q7kNvwHbShf_&_nc_oc=AdktWe6XYdsTKsyaJZ1rOBq2KAPm0I86kW0TqLYBaFTYdQjp46A30ePzqisjUDBWI5E&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PUBnG1q5Qvn9Iw_i9DGo_w&oh=00_AfexbX6ZMhl9LyoAszdyBTBDtLqRblQqqOTzfkf4IAMgkg&oe=68FF00D9" alt="Team Member">
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Andi Wijaya</h3>
+                        <p class="member-position">Lead Photographer</p>
+                        <p class="member-bio">15+ years of experience in professional photography</p>
+                    </div>
+                </div>
+                <div class="team-member" data-aos="fade-up" data-aos-delay="200">
+                    <div class="member-image">
+                        <img src="https://scontent.cdninstagram.com/v/t51.75761-15/476964837_18146315347371039_6195516407903644762_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ig_cache_key=MzU2NzEzNjEwNTQyNDI3Njc0MA%3D%3D.3-ccb1-7&ccb=1-7&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjEwMDB4MTAwMC5zZHIuQzMifQ%3D%3D&_nc_ohc=bBLJUtmLeuQQ7kNvwHMAsqy&_nc_oc=Adnlj-aWhOIcC2LYLOZzxeasnJH0FnXWszfueg6X9n_gqpEGceKDTRCvArDnJm-Tp4U&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PUBnG1q5Qvn9Iw_i9DGo_w&oh=00_AffAO0xZK_vik68qyfhbz6vyEuWjHqA-3RSxht1CA-Fr2Q&oe=68FF135A" alt="Team Member">
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Sarah Putri</h3>
+                        <p class="member-position">Creative Director</p>
+                        <p class="member-bio">Expert in creative direction and visual storytelling</p>
+                    </div>
+                </div>
+                <div class="team-member" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member-image">
+                        <img src="https://scontent.cdninstagram.com/v/t51.82787-15/558384601_17845293186579103_6347007565082694469_n.jpg?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=106&ig_cache_key=MzczMzY1NTg0MTU1NzA3NzgyMg%3D%3D.3-ccb1-7&ccb=1-7&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0Mzl4MTkxOS5zZHIuQzMifQ%3D%3D&_nc_ohc=LQF9nQj9v_UQ7kNvwFmmqQj&_nc_oc=Adk6kQCc6MlhCw8eDpMvCOAR3nHj3sPS2exof6nzBfLaSPnnUEZ-FwWsGDx6KEk0sVQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=360oZia3nwJGG2rEsxlykA&oh=00_AfdIsOFlVCReVpqyjv8TXYd3LKgVNG6TaRpp_-6K4wpTPg&oe=68FF08E5" alt="Team Member">
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Budi Santoso</h3>
+                        <p class="member-position">Marketing Manager</p>
+                        <p class="member-bio">Digital marketing specialist with proven track record</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-subtitle">GET IN TOUCH</div>
+                <h2 class="section-title">Contact Us</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Let's Work Together</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@haisen.id</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Jakarta, Indonesia</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Hours</h4>
+                            <p>Mon - Sat: 9AM - 6PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form" data-aos="fade-left">
+                    <h3>Send Message</h3>
+                    <form onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row footer-content">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <h4><i class="fas fa-camera"></i> HAISEN</h4>
+                        <p>Professional Photography & Digital Marketing Agency dedicated to capturing your precious moments and building your digital presence.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#products">Products</a></li>
+                            <li><a href="#team">Team</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Wedding Photography</a></li>
+                            <li><a href="#">Corporate Photography</a></li>
+                            <li><a href="#">Product Photography</a></li>
+                            <li><a href="#">Video Production</a></li>
+                            <li><a href="#">Digital Marketing</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to get updates on our latest services and offers.</p>
+                        <form onsubmit="handleNewsletter(event)" style="margin-top: 20px;">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                                <button class="submit-btn" type="submit" style="width: auto; padding: 0 20px;">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HAISEN. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary-color);"></i> by HAISEN Team</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Shopping Cart</h3>
+                <span class="close-cart" onclick="toggleCart()">&times;</span>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="text-center text-secondary">Your cart is empty</p>
+            </div>
+            <div class="cart-total" id="cartTotal" style="display: none;">
+                <div class="total-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">Rp 0</span>
+                </div>
+                <div class="total-row">
+                    <span>Tax (10%):</span>
+                    <span id="tax">Rp 0</span>
+                </div>
+                <div class="total-row">
+                    <span>Total:</span>
+                    <span id="totalAmount">Rp 0</span>
+                </div>
+                <button class="checkout-btn" onclick="checkout()">
+                    <i class="fas fa-credit-card"></i> Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <span class="close-search" onclick="toggleSearch()">&times;</span>
+            <form class="search-form" onsubmit="handleSearch(event)">
+                <input type="text" class="search-input" placeholder="Search for services, products, or articles..." required>
+                <button type="submit" class="search-submit">Search</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal" id="quickViewModal">
+        <div class="quick-view-content">
+            <span class="close-quick-view" onclick="closeQuickView()">&times;</span>
+            <div class="quick-view-grid">
+                <div class="quick-view-images">
+                    <div class="main-image">
+                        <img src="https://picsum.photos/seed/quickview/400/400" alt="Product" id="mainImage">
+                    </div>
+                    <div class="thumbnail-list">
+                        <div class="thumbnail active" onclick="changeImage(this, 'https://picsum.photos/seed/quickview/400/400')">
+                            <img src="https://picsum.photos/seed/quickview/80/80" alt="Thumbnail">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage(this, 'https://picsum.photos/seed/quickview2/400/400')">
+                            <img src="https://picsum.photos/seed/quickview2/80/80" alt="Thumbnail">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage(this, 'https://picsum.photos/seed/quickview3/400/400')">
+                            <img src="https://picsum.photos/seed/quickview3/80/80" alt="Thumbnail">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage(this, 'https://picsum.photos/seed/quickview4/400/400')">
+                            <img src="https://picsum.photos/seed/quickview4/80/80" alt="Thumbnail">
+                        </div>
+                    </div>
+                </div>
+                <div class="quick-view-info">
+                    <h3 id="quickViewTitle">Product Title</h3>
+                    <div class="quick-view-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-count">(128 reviews)</span>
+                    </div>
+                    <div class="quick-view-price" id="quickViewPrice">Rp 0</div>
+                    <div class="quick-view-description">
+                        <p>Professional service with high-quality results. Our team of experts ensures the best outcome for your needs.</p>
+                    </div>
+                    <div class="quantity-selector">
+                        <label>Quantity:</label>
+                        <div class="quantity-controls-quick">
+                            <button type="button" class="quantity-btn-quick" onclick="decreaseQuickViewQuantity()">-</button>
+                            <input type="number" class="quantity-input-quick" id="quickViewQuantity" value="1" min="1" max="99">
+                            <button type="button" class="quantity-btn-quick" onclick="increaseQuickViewQuantity()">+</button>
+                        </div>
+                    </div>
+                    <div class="quick-view-actions">
+                        <button class="add-to-cart-quick" onclick="addToCartFromQuickView()">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <button class="wishlist-quick" id="quickViewWishlist" onclick="toggleQuickViewWishlist()">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <!-- <div class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </div> -->
+
+    <!-- Live Chat -->
+    <div class="live-chat">
+        <div class="chat-bubble" onclick="openLiveChat()">
+            <i class="fas fa-comments"></i>
+        </div>
+
+        <div id="chat-window" class="chat-window hidden">
+            <div class="chat-header">
+                <span>Live Chat</span>
+                <button onclick="closeLiveChat()">×</button>
+            </div>
+            <div id="chat-body" class="chat-body"></div>
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Ketik pesan..." onkeypress="handleKey(event)">
+                <button onclick="sendMessage()">Kirim</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tambahkan FontAwesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <!-- Chatbot Script -->
+    <script src="js/chatbot.js"></script>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/darkMode.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
